@@ -1,0 +1,17 @@
+element selected {
+    background-color: @blue;
+    text-color: #FFFFFF;
+    border: 1px;
+    border-color: @cyan;
+}
+
+element-icon {
+    size: 32px;
+    background-color: transparent;
+}
+element selected {
+    background-color: #367BF5;
+    text-color: #FFFFFF;
+    border: 1px;
+    border-color: #00D9FF;
+}
